@@ -482,7 +482,7 @@ function mountCabinet(root: HTMLElement, view: AppView, store: BoothLeaderboardS
                 : l.surgeFromRival
                   ? `<span class="node-badge surge">SURGE</span>`
                   : "";
-          return `<div class="node-chip" style="left:${l.x.toFixed(1)}px;top:${l.y.toFixed(1)}px">${badge}<span class="node-key">${keyLabel}</span></div>`;
+          return `<div class="node-chip" data-player="${l.playerId}" data-idx="${l.nodeIndex}" data-kind="${l.kind}" data-order="${l.clutchOrder}" style="left:${l.x.toFixed(1)}px;top:${l.y.toFixed(1)}px">${badge}<span class="node-key">${keyLabel}</span></div>`;
         })
         .join("");
     } else {
