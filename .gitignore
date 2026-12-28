@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+__pycache__/
+.pytest_cache/
+.idea/workspace.xml
+.idea/shelf/
+.idea/tasks.xml

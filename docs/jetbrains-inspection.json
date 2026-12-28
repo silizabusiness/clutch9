@@ -1,0 +1,17 @@
+{
+  "tool": "JetBrains PyCharm 2025.3 (Build #PY-253.28294.336)",
+  "scope": "tools/",
+  "before_refactor": {
+    "PyAttributeOutsideInitInspection": 1,
+    "PyPep8NamingInspection": 1,
+    "PyTypeHintsInspection": 1,
+    "SpellCheckingInspection": 1,
+    "total_code_issues": 4
+  },
+  "after_refactor": {},
+  "total_code_issues_after": 0,
+  "environment_notices": {
+    "PyClassHasNoInitInspection": 1,
+    "PyInterpreterInspection": 2
+  }
+}
